@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ComposeApp",
-            url: "https://github.com/MagicFeedback/DeepdotsSDK-SPM/releases/download/0.8.1/DeepdotsSDK-0.8.1.xcframework.zip",
-            checksum: "2a55a7ea239f987345fcaa346147cc969c15b71f3c6dcaad711d7b17483b2f19"
+            url: "https://github.com/MagicFeedback/DeepdotsSDK-SPM/releases/download/0.8.2/DeepdotsSDK-0.8.2.xcframework.zip",
+            checksum: "dcef53c17a0d3402f5c0135f7501d6a46a8b9423871f7988f01ee90e5209f56d"
         )
     ]
 )
